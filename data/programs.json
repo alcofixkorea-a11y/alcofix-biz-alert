@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T12:01:08.762+09:00",
-  "today": "2026-11-30",
+  "generatedAt": "2026-12-01T19:16:20.048+09:00",
+  "today": "2026-12-01",
   "sources": {
     "kstartup": {
       "error": "Unexpected token '<', \"<br>\r\n<br>\"... is not valid JSON"
     },
     "bizinfo": {
-      "count": 122
+      "count": 120
     }
   },
   "items": [
@@ -39,11 +39,11 @@
       "attachments": [
         {
           "name": "2027년도 유기농업자재지원 사업 시행지침.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779055&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY3NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDU1IiwiZmlsZVNuIjoiMSJ9.91XeulC0S8xSzBSwU2SDvlQmwIlQtWlNZJ_15wa-HP4"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779055&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5MSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDU1IiwiZmlsZVNuIjoiMSJ9.TbxaA2pphkuWmK9WMEzw-oz3K-miSugoJ_QRhd8eFa4"
         },
         {
           "name": "2027년 유기농업자재 지원사업 신청 공고.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779054&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY3NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDU0IiwiZmlsZVNuIjoiMSJ9.8RFDwSFXjjCEuGMcfsjOL2acqp6GPj0TWcrXDhOJvNw"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779054&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5MSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDU0IiwiZmlsZVNuIjoiMSJ9.iRbCpAAOgh2ZIMS0XScI15FUETaXyyRCXPr3TN3mTWQ"
         }
       ]
     },
@@ -76,15 +76,15 @@
       "attachments": [
         {
           "name": "(서식2)_붙임_서식.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000754580&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY3OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU0NTgwIiwiZmlsZVNuIjoiMCJ9.amFb1d6QajnWDfJlDllA12VuyeTFKN31d3NH6VhL1Us"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000754580&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU0NTgwIiwiZmlsZVNuIjoiMCJ9.NX5YQ50qokyS5mxMMx7Qweacd7LykHDwtC82oUeM6SE"
         },
         {
           "name": "(서식1)_사업신청서_및_계획서.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000754580&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY3OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU0NTgwIiwiZmlsZVNuIjoiMSJ9.Fmfk7i7pVJFyjOvrsmxLVIWteq10iEii35FNiSq61fk"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000754580&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU0NTgwIiwiZmlsZVNuIjoiMSJ9.se-ZbnQjO17O2C1qtBseIIks5ULJbsafN8gYToKs2FQ"
         },
         {
           "name": "EMS_해외물류비_지원사업_공고문.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000754579&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY3OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU0NTc5IiwiZmlsZVNuIjoiMCJ9.CnI6RffOWuIrI1LpurmIXcW-eFXaL6bb15v9w_OYZlE"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000754579&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU0NTc5IiwiZmlsZVNuIjoiMCJ9.UYRXCbACMfBZDU4gurj0KIJlsLw2ZJX0jwQSdsNFHxE"
         }
       ]
     },
@@ -117,7 +117,7 @@
       "attachments": [
         {
           "name": "[세종창조경제혁신센터] 2026 창업-BuS in 세종 수요투자라운드(미니IR피칭) 신청 안내.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756367&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2MzY3IiwiZmlsZVNuIjoiMCJ9.Ny4tlJORXtUy__J3e15ON4JHwGN7GAeP8LK0A2SbjKA"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756367&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2MzY3IiwiZmlsZVNuIjoiMCJ9.PaXt9xGa4yINATQs_LmBdg9thHuUGqchubUAH9H27dM"
         }
       ]
     },
@@ -150,11 +150,11 @@
       "attachments": [
         {
           "name": "붙임+2.+2026년+세종테크밸리+첨단기업+유치+임차료+지원사업+희망기업임차기업+모집+신청서식.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758803&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4ODAzIiwiZmlsZVNuIjoiMCJ9.d8NhptWwoJF8xIj-V0FacnnBz7lJ1sNSfg9ul3B4Wl8"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758803&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4ODAzIiwiZmlsZVNuIjoiMCJ9.IaLZj-iUp4h6kaoIPANbDWuvyq7cgt_OyHSlzeqbT-8"
         },
         {
           "name": "붙임+1.+2026년+세종테크밸리+첨단기업+유치+임차료+지원사업+희망기업임차기업+모집+수정+공고문+.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758802&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4ODAyIiwiZmlsZVNuIjoiMSJ9.zMEdAhgfUC5chlJR0w7fULpV2WcWZNwcOe1xH2Sb7s4"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758802&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4ODAyIiwiZmlsZVNuIjoiMSJ9.nASHP3JL01rss0w1Rb8tCoBASHBzhUDUcj6P8xinS3U"
         }
       ]
     },
@@ -187,7 +187,7 @@
       "attachments": [
         {
           "name": "[공고문] 2026년 다수공급자계약(MAS) 컨설팅.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000759009&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU5MDA5IiwiZmlsZVNuIjoiMSJ9.5DlmazNPN10-qTG0EPQcpJtWee4usj-hwswOiNN9cZ0"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000759009&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU5MDA5IiwiZmlsZVNuIjoiMSJ9.dEnVRV9Ld2JyhS945gCKi9ya0jCglMM8F2krHBgqxBU"
         }
       ]
     },
@@ -220,11 +220,11 @@
       "attachments": [
         {
           "name": "kpc-AI훈련지원사업-4P브로슈어.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770427&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwNDI3IiwiZmlsZVNuIjoiMSJ9.DgW6U15L2So7dXGs3m2C0QL8aksyKhvGSi47JA2VkoM"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770427&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwNDI3IiwiZmlsZVNuIjoiMSJ9.4bgpprY42wcGGvQDINLuTmQrErIJCWT27xDw4n3kVCA"
         },
         {
           "name": "★기업용 사업안내자료 8페이지.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770285&fileSn=4&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwMjg1IiwiZmlsZVNuIjoiNCJ9.RxhrwVRTY9afc_e4He5u6PKE-CgK89VnY1doB1LDKgM"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770285&fileSn=4&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwMjg1IiwiZmlsZVNuIjoiNCJ9.FaUVz1VIR5FoKWjjmThq41bMV0Cx4V9ZmuLzxyzwUDw"
         }
       ]
     },
@@ -257,11 +257,11 @@
       "attachments": [
         {
           "name": "(붙임)_★_2026년_중소기업육성자금_지원계획_변경(2차)_공고문.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770862&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwODYyIiwiZmlsZVNuIjoiMCJ9.kHMtd_6julfKAWAj5tBMYHm0iizU-CUpnG583Lbrtes"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770862&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwODYyIiwiZmlsZVNuIjoiMCJ9.sL7Q8rkRtf1gUgwZtPtfarz3C4axNF6bE3Wma5Mlllg"
         },
         {
           "name": "(붙임)_★_2026년_중소기업육성자금_지원계획_변경(2차)_공고문.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770861&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwODYxIiwiZmlsZVNuIjoiMCJ9.JTwV8zMzeG8dUXb6xg193q8h-vjph0jeOVLIS63XZo4"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000770861&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzcwODYxIiwiZmlsZVNuIjoiMCJ9.CXDj6uP-MEcsVmReokLSnSwvW3fANBFEeg5hS3Rj7Rg"
         }
       ]
     },
@@ -294,11 +294,11 @@
       "attachments": [
         {
           "name": "[발송공문] 2026년 중소기업 제조물배상책임(PL) 지원사업 참여기업 모집 공문(상시모집).pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775604&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NjA0IiwiZmlsZVNuIjoiMCJ9.QfZjjT-eCiM0Rvm9qkCVPpa1H50226TCeI_QAW5c93A"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775604&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NjA0IiwiZmlsZVNuIjoiMCJ9.fA-dEN1kfhfSskeC_IiECtVCvyXwtidH_3uQe5i3ca8"
         },
         {
           "name": "[공고문] 2026년 중소기업 제조물배상책임(PL)보험 참여기업 모집(상시모집).hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775603&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NjAzIiwiZmlsZVNuIjoiMCJ9.wK3hZjasoidcvUcrtoOJJr3AulDma7246iA3oYKCtHw"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775603&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NjAzIiwiZmlsZVNuIjoiMCJ9.StI7jjiGyicZw3oQknpZR4QcdFp_lJaRIfvxTXuiEto"
         }
       ]
     },
@@ -331,418 +331,20 @@
       "attachments": [
         {
           "name": "붙임2.+포스터+2026년+세종시+중소기업+정보보호+지원+사업+수요기업+모집상시+홍보포스터.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778113&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEzIiwiZmlsZVNuIjoiMCJ9._DUb01dZ0Hs_SurkHpNqSIz6NSbKVoNhpXiv7Kim0Ow"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778113&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEzIiwiZmlsZVNuIjoiMCJ9.t22kpZZj8fp0HIq7l2lRxKkIs40m-bNyZoxqUbxyOnc"
         },
         {
           "name": "붙임3-1.+정보보호+지원+가이드+2026년+ICT+중소기업+정보보호+지원+사업+수요기업+지원+가이드충청권-에스원.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778113&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEzIiwiZmlsZVNuIjoiMSJ9.oiBbywuA0CuTWGEeux52Vz5MVbMKvquzv9TUHxQxfyQ"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778113&fileSn=3&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEzIiwiZmlsZVNuIjoiMyJ9.vPOVBO4qR5YpndvaVLB9ZCNTob8LlFsuJzsFb3gigr0"
         },
         {
           "name": "붙임3-2.+정보보호+지원+가이드+2026년+ICT+중소기업+정보보호+지원+사업+수요기업+지원+가이드충청권-SK쉴더스.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778113&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEzIiwiZmlsZVNuIjoiMiJ9.5mGCxZjDNiygEnvnMRFOCoNf5r8G3IGArWofxc0lCkY"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778113&fileSn=4&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEzIiwiZmlsZVNuIjoiNCJ9.p92j8L7x-pQv8P3PBy8EVIZ5T8z6_leilOZpmugrQNU"
         },
         {
           "name": "붙임1.+공고문+2026년+세종시+중소기업+정보보호+지원+사업+수요기업+모집+공고상시.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778112&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEyIiwiZmlsZVNuIjoiMCJ9.snHTYwOSq9W126YUbW7pEta9NM6VGcxGX27e_IznEvY"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000778112&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc4MTEyIiwiZmlsZVNuIjoiMCJ9.IYSMgmCG6bFpEzzytbsg5PEGy5EPWatquD-ExpWIbd0"
         }
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000128083",
-      "source": "bizinfo",
-      "title": "한국철도공사 중소기업 산업안전 AI 전환 지원과제 AI-RAIL 부스터 중소기업 모집 공고",
-      "org": "중소벤처기업부 · 대중소기업농어업협력재단",
-      "category": "기술",
-      "sector": "기술·R&D",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-11-23",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128083",
-      "summary": "상생협력재단은 한국철도공사의 중소기업 산업안전 AI전환을 지원하고자「AI-RAIL 부스터 지원과제」공동협력사업 참여기업을 다음과 같이 모집하오니 많은 관심과 참여를 바랍니다. ☞ 산업안전 분야의 AI전환을 희망하는 제조 중소기업 - 중소기업기본법 제2조에 따른 중소기업(소상공인, 사회적기업 포함) ☞ RㆍAㆍIㆍL 단계별 프로그램을 기반으로 산업안전 관리 및 AI 인프라 구축 등 진단결과에 따른 컨설팅ㆍ직접지원(기업당 600만원 내외) ※ 자세한 지원내용 공고문 참조",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-11-24",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000127858",
-      "source": "bizinfo",
-      "title": "2027년 스페인 바르셀로나 비타푸드 전시회(Vitafoods Europe 2027) 한국관 참가기업 모집 공고",
-      "org": "산업통상부 · 대한무역투자진흥공사",
-      "category": "수출",
-      "sector": "판로·수출",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-11-11",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127858",
-      "summary": "KOTRA와 한국의약품수출입협회는 2027년 5월 18일 ~ 5월 20일 (3일간) 스페인 바르셀로나에서 개최되는 ‘2027 스페인 바르셀로나 비타푸드 전시회(Vitafoods Europe 2027)’ 한국관 참가기업을 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 2027 스페인 바르셀로나 비타푸드 전시회(Vitafoods Europe 2027) 한국관에 참가를 원하는 기업 - 전시품목 : 의약품ㆍ건강기능식품ㆍ화장품 원료 및 완제품, 위탁개발ㆍ생산(CMO/CDMO), 자체 브랜드 솔루션(OEM/ODM), 제조기술/",
-      "foodBio": true,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-11-12",
-      "sources": [
-        "bizinfo"
-      ],
-      "attachments": [
-        {
-          "name": "필수제출 및 참고서류.zip",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779521&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5NTIxIiwiZmlsZVNuIjoiMSJ9.PLYQdzetIVrW3aNPDAlaqRiS4HzofvC6cq6wLfpVwXM"
-        },
-        {
-          "name": "2027 스페인 바르셀로나 비타푸드 전시회 공고문.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779510&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5NTEwIiwiZmlsZVNuIjoiMSJ9.oyCEu_mKpPGfi2ltfKfceM4hOFxzNGZhlBohlyHs0pI"
-        }
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000127804",
-      "source": "bizinfo",
-      "title": "2026년 3차 친환경인증선박 보급지원사업 공고",
-      "org": "해양수산부 · 한국해양교통안전공단",
-      "category": "경영",
-      "sector": "경영·기타",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-11-09",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127804",
-      "summary": "2026년 친환경인증선박 보급지원사업의 시행과 관련하여 목적, 지원규모 및 대상, 선정 기준, 사업신청 구비서류, 지원대상자 선정 일정 등을 다음과 같이 공고합니다. ☞ 신청 자격을 갖춘 자로서 사업 공고일(’26.11.9.) 기준 당해연도 또는 전년도에 국내조선소와 친환경인증선박 건조계약을 체결하여, 선박을 건조 중이거나 건조를 완료한 자 ※ 자세한 신청자격 공고문 참조 ☞ 국내 친환경인증선박 신조 수요 등을 고려하여 ’26년 예산의 범위 내에서 지원 - 선박 건조가격을 기준으로 보조금 차등지원 ※ 자세한 지원내용 공고문 참조",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-11-11",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000127557",
-      "source": "bizinfo",
-      "title": "2026년 11월 문화산업특화보증 공고",
-      "org": "문화체육관광부 · 한국콘텐츠진흥원",
-      "category": "금융",
-      "sector": "자금·융자",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-11-01",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557",
-      "summary": "콘진원-신보가 기존 진행하던 [문화콘텐츠기업보증], [콘텐츠IP보증]은 신용보증기금의 2026년도 보증재원 한도 소진에 따라 보증 신청ㆍ접수가 마감되었음을 안내해 드립니다. 이에 콘텐츠기업의 지속적인 자금환경 안정화를 위하여 기술보증기금과 협력하여 [문화산업특화보증]을 안내해드리니 아래 사항을 참고해주시기 바랍니다. ☞ 문화콘텐츠 제작사(문화산업전문회사 제외) - 업종(분야) : 게임, 방송(드라마ㆍ예능), 애니메이션, 영화, 음악, 공연(뮤지컬ㆍ콘서트), 만화, 출판, 캐릭터 9개 분야 ☞ 콘텐츠기업의 콘텐츠 기획ㆍ제작 단계 자금",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-10-30",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000127435",
-      "source": "bizinfo",
-      "title": "2026년 창업도시 조성 프로젝트 창업도시 모집 공고",
-      "org": "중소벤처기업부 · 창업진흥원",
-      "category": "창업",
-      "sector": "창업·사업화",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-10-23",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127435",
-      "summary": "수도권과 비수도권 간 창업생태계 격차를 완화하고, 지역 창업생태계를 활성화하기 위한 창업도시 조성 프로젝트를 추진하고자, 창업도시 조성을 희망하는 광역자치단체(시ㆍ도)를 모집공고 합니다. ☞ 4극(충청ㆍ호남ㆍ대경ㆍ동남권)과 3특(강원ㆍ전북ㆍ제주) 내 광역자치단체 ※ 자세한 지원대상 공고문 참조 ☞ 지역창업패키지 사업을 공급하여 창업기업 사업화 자금과 프로그램 운영비 4년간, 600억원 내외의 직접 지원 예산 지원 ※ 자세한 지원내용 공고문 참조",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-10-24",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000128103",
-      "source": "bizinfo",
-      "title": "2026년 한국건강증진개발원 기술자료 임치 계획 공고",
-      "org": "보건복지부 · 한국건강증진개발원",
-      "category": "기술",
-      "sector": "기술·R&D",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-10-14",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128103",
-      "summary": "중소기업의 핵심 기술자료 및 영업비밀 보호를 위한 임치 비용 지원을 통해 기술 경쟁력 강화 및 기술보호 문화 확산에 기여하기 위한 사업입니다. ☞ 중소기업 ☞ 임치계약 수수료(1년 단위) 지원 ※ 자세한 지원내용 공고문 참조",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-11-24",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000126976",
-      "source": "bizinfo",
-      "title": "2026년 제5차 기업부설창작연구소(전담부서) 인정신청 공고",
-      "org": "문화체육관광부 · 한국콘텐츠진흥원",
-      "category": "경영",
-      "sector": "경영·기타",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-10-01",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126976",
-      "summary": "문화체육관광부와 한국콘텐츠진흥원에서는 ‘2026년 제5차 기업부설창작연구소(전담부서) 인정심의’를 다음과 같이 공고하오니 본 제도의 인정을 희망하는 기관(기업)은 관련 규정 및 절차에 따라 신청하여 주시기 바랍니다. ☞ 기업부설창작연구소(창작전담부서)의 설립 주체는 기업(개인기업 포함)으로, 영리활동을 수행하는 기관 - 창작연구소(전담부서)의 창작개발활동은 문화산업진흥 기본법 제2조에 정의된 문화산업 분야 - 창작개발활동은 인정업무규정 제2조의 정의에 따르며, 사업화 이전 단계 과정으로 한정 ※ 자세한 지원대상 공고문 참조 ☞ 법인",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-10-07",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000126833",
-      "source": "bizinfo",
-      "title": "2026년 AI 기반 바이오 소재 융복합 제품의 정보분석 및 특허 창출 지원 사업 수혜기업 모집 공고",
-      "org": "산업통상부 · 범부처통합헬스케어협회",
-      "category": "기술",
-      "sector": "기술·R&D",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-09-22",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126833",
-      "summary": "2026년도 산업통상부, 한국산업기술시험원이 지원하는「AI 기반 바이오 소재 융복합 제품의 적용ㆍ검증 및 시장진출 지원」사업에 참여를 희망하는 기업의 많은 신청 바랍니다. ☞ 화장품ㆍ식품ㆍ의약외품 등 바이오 소재 기반 제품을 제조하거나 제조된 제품을 유통ㆍ판매하는 기업으로, 보유 제품ㆍ소재의 기술적 차별성 확보를 위해 기능성ㆍ배합비 등에 대한 정보분석 수요가 있으며, 지식재산권 확보 계획을 통해 지원 기간 내 특허출원이 가능한 기업 ※ 자세한 지원대상 공고문 참조 ☞ 유형① (정보분석) 요청 주제(소재ㆍ기능성 등) 정보분석 지원 -",
-      "foodBio": true,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-09-30",
-      "sources": [
-        "bizinfo"
-      ],
-      "attachments": [
-        {
-          "name": "2._신청서식.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000774887&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc0ODg3IiwiZmlsZVNuIjoiMCJ9.ao1HQU6Obxt-X_eBqEcnA_aKy9S3vZmaq8JGk7Zye74"
-        },
-        {
-          "name": "1._사업공고문.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000774886&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc0ODg2IiwiZmlsZVNuIjoiMCJ9.84YhJu7YagJfszQGh-dC0uRhLAE0qIenlJ8VguvEJy0"
-        }
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000126507",
-      "source": "bizinfo",
-      "title": "2026년 중소기업 특성화고 인력양성사업 참여기업 모집 공고",
-      "org": "중소벤처기업부 · 한국경영혁신중소기업협회",
-      "category": "인력",
-      "sector": "인력",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-09-15",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126507",
-      "summary": "협회는 중소기업의 인력난 해소와 기업의 인력지원을 위해 「2026년 중소기업 특성화고 인력양성사업」 참여기업을 모집하오니 아래 수요조사에 많은 참여 부탁드립니다. ☞ 특성화고 고등학생 졸업자를 채용 연계하고 싶은 기업 - 제조업ㆍ경영사무ㆍ디자인ㆍIT, SWㆍSNS컨텐츠 등 유능한 졸업(예정)자를 추천받고 싶은 기업 ☞ 채용조건에 맞는 학교ㆍ학생 후보 우선 추천 및 매칭 지원 - 지역ㆍ직무ㆍ학과 기반의 맞춤형 협약 지원 - 통합 고용 세액공제, 청년일자리도약장려금(1년 최대 720만원), 일자리 창출 기업 보증 비율 상향 및 보증료 ",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-09-23",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000127602",
-      "source": "bizinfo",
-      "title": "2027년 코리아그랜드세일 참여기업 모집 공고",
-      "org": "문화체육관광부 · 한국방문의해위원회",
-      "category": "내수",
-      "sector": "판로·수출",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-09-14",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127602",
-      "summary": "한국방문의해위원회는 방한 외래객 유치 및 관광 소비 촉진을 통한 인바운드 관광산업 활성화를 위해 외국인 대상 쇼핑문화관광축제 ‘코리아그랜드세일(Korea Grand Sale)’을 개최합니다. 이번 행사에 함께할 참여기업을 아래와 같이 모집하오니 적극적인 관심과 참여 바랍니다. ☞ 외국인 개별관광객(FIT) 대상 상품ㆍ콘텐츠 및 서비스 제공 기업 - 업종예시 : 쇼핑, 숙박, 식음, 체험, 뷰티ㆍ건강, 교통, 편의서비스 등 ☞ 공식 홈페이지 및 SNS 채널 연계 콘텐츠 제작 및 홍보 지원 - 글로벌 OTA 플랫폼을 통한 타깃국가별 맞",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-11-03",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000122273",
-      "source": "bizinfo",
-      "title": "2026년 찾아가는 1:1 디지털 교육 소상공인 모집 공고",
-      "org": "중소벤처기업부 · 소상공인시장진흥공단",
-      "category": "경영",
-      "sector": "경영·기타",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "소상공인",
-      "applyStart": "2026-05-20",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122273",
-      "summary": "소상공인의 온라인 판로 진출 및 디지털 전환 실현을 위한「’26년 찾아가는 1:1 디지털 교육」에 참여를 희망하는 소상공인을 모집합니다. ☞ 온라인 진출의사가 있으나, 디지털 활용 수준 및 경영여건으로 집체교육 참여가 어려운 디지털 취약계층 소상공인 - ｢소상공인 기본법｣ 제2조에 따른 소상공인으로, 신청일 현재 정상적으로 영업 중인 점포 ☞ 집합교육 참여가 어려운 소상공인을 대상으로 온라인 플랫폼 입점 및 홍보 방법 등 찾아가는 1:1 디지털 교육 지원",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-10-31",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000127265",
-      "source": "bizinfo",
-      "title": "2026년 온라인수출플랫폼 사업 수출계약 대응 지원 참여기업 모집 공고",
-      "org": "중소벤처기업부 · 중소벤처기업진흥공단",
-      "category": "수출",
-      "sector": "판로·수출",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-04-06",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127265",
-      "summary": "온라인수출플랫폼(GobizKorea) 무역전문가를 통해 중소벤처기업의 B2B 수출계약 체결을 지원하는 수출계약 대응 지원 사업에 참여할 기업을 다음과 같이 모집합니다. ☞ 온라인수출플랫폼(GobizKorea) 입점(예정)기업(상품등록 기업) -「중소기업기본법」제2조에 따른 중소기업으로, 아래의 지원제외대상에 해당되지 않고, 주 업종이 지원제외업종에 해당되지 않는 기업 ※ 자세한 지원대상 공고문 참조 ☞ 중소기업 판매상품에 대한 해외바이어의 구매문의 유효성 검증 및 수출 협상, 제반서류 작성 등 무역실무 지원 - (유효성 검증) 검증",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-10-17",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000124978",
-      "source": "bizinfo",
-      "title": "2026년 해외규격인증획득지원사업(전략지원) 참여기업 모집 변경 공고",
-      "org": "중소벤처기업부 · 한국화학융합시험연구원",
-      "category": "수출",
-      "sector": "판로·수출",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-01-30",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124978",
-      "summary": "중소기업의 해외시장 진출에 필요한 해외규격인증 획득을 지원하는「해외규격인증획득지원사업(전략지원)」참여기업 모집을 다음과 같이 공고합니다. ​☞ 전년도 직접수출액 5,000만불 미만의 중소기업 ※ 단, 글로벌 강소기업 1000+ 지정기업은 5,000만불 이상도 지원 가능 ☞ 해외규격인증 획득에 필수적으로 소요되는 인증비, 시험비 및 컨설팅비 등 인증획득비용의 일부(50% ~ 70%) 지원 ※ 지원한도 : 기업당 최대 4건, 1억원 한도 내 지원(트랙 무관 연간 합산)",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-09-23",
-      "sources": [
-        "bizinfo"
-      ]
-    },
-    {
-      "id": "bizinfo-PBLN_000000000126444",
-      "source": "bizinfo",
-      "title": "2026년 하반기 직무발명제도 컨설팅 신청 공고",
-      "org": "지식재산처 · 한국발명진흥회",
-      "category": "경영",
-      "sector": "경영·기타",
-      "orgType": "중앙부처·공공",
-      "region": "전국",
-      "target": "중소기업",
-      "applyStart": "2026-01-05",
-      "applyEnd": "2026-11-30",
-      "alwaysOpen": false,
-      "status": "open",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126444",
-      "summary": "한국발명진흥회에서 2026년 무료 직무발명제도 컨설팅 신청을 공고합니다. ​ ​☞ 직무발명제도 도입을 희망, 제정 중이거나 곧 시행 예정인 기업 - 직무발명제도 운영에 애로사항이 있는 기업 - 직무발명보상 우수기업 인증제 희망 또는 미선정 기업 ☞ 중소ㆍ중견기업 컨설팅 지원",
-      "foodBio": false,
-      "youngOk": null,
-      "enyyOk": null,
-      "ageRaw": "",
-      "enyyRaw": "",
-      "privateHost": false,
-      "firstSeen": "2026-09-23",
-      "sources": [
-        "bizinfo"
       ]
     },
     {
@@ -774,11 +376,11 @@
       "attachments": [
         {
           "name": "2. 2026년 의료기기 사업화 촉진 사업 지원 기업 신청 양식.zip",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780768&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNzY4IiwiZmlsZVNuIjoiMCJ9.1QXkgAiiJkHGCzcYwzf-Ecvz0D001HF9LYvPyVrkOD4"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780768&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNzY4IiwiZmlsZVNuIjoiMCJ9.T4DU4IPIaTrIVRojDL1yFJLg6uWDSd1HSADBZfc5Xd0"
         },
         {
           "name": "1. 2026년 의료기기 사업화 촉진 사업 지원 기업 상시 모집 공고.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780767&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNzY3IiwiZmlsZVNuIjoiMCJ9._p-x4Fw2Ki_MEwBgQ36xaVjIosZclx3959uvqFWbjLY"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780767&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNzY3IiwiZmlsZVNuIjoiMCJ9.-m7nnoOquNmMnbR62rnrpMBOaftgbOQmjpbkp95fPW4"
         }
       ]
     },
@@ -1054,15 +656,15 @@
       "attachments": [
         {
           "name": "2. 2026년 공공연구기관·대학 기술나눔 목록(106건).xlsx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779075&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDc1IiwiZmlsZVNuIjoiMCJ9.GMXweW9l2HqvCwZyUqrqY2OkNKjvfNYF55uoXrWTk2g"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779075&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDc1IiwiZmlsZVNuIjoiMCJ9.-M1Lf5_Fz6m1Q4lW-wxnzBveTR1QgD5Bc2Pm0aJodj4"
         },
         {
           "name": "2026년도 산업통상부-공공연구기관·대학 기술나눔 공고.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779075&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDc1IiwiZmlsZVNuIjoiMSJ9.Of3HAOTlyl9kNR5rRQTONpRGw3vyuMgJG60z_RzPeOY"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779075&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDc1IiwiZmlsZVNuIjoiMSJ9.7b-J9ANXcY4_uej-k6y9m5KW_KHRIiMA6sqYf8zmh1o"
         },
         {
           "name": "2026년도 산업통상부-공공연구기관·대학 기술나눔 공고+.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779074&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDc0IiwiZmlsZVNuIjoiMSJ9.SVwsr2DgCUdsI5KbkLiL6WmN4gTloN1tg43BmiZmM4U"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779074&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDE5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5MDc0IiwiZmlsZVNuIjoiMSJ9.n1hHT6yefDHjrgJV_XBE6YVEaeB_6dDLyqVXg5c9KsU"
         }
       ]
     },
@@ -1089,6 +691,33 @@
       "enyyRaw": "",
       "privateHost": false,
       "firstSeen": "2026-10-14",
+      "sources": [
+        "bizinfo"
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128188",
+      "source": "bizinfo",
+      "title": "2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 공고",
+      "org": "중소벤처기업부 · 한국중소벤처기업유통원",
+      "category": "경영",
+      "sector": "경영·기타",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "소상공인",
+      "applyStart": "2026-11-26",
+      "applyEnd": "2026-12-10",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128188",
+      "summary": "소상공인의 온라인시장 진출 및 판로 지원을 위한 「2026년 소상공인 온라인 홍보 지원사업」을 다음과 같이 공고하오니, 많은 참여를 바랍니다. ☞ 온라인 홍보를 희망하는「소상공인기본법」 제2조에 따른 소상공인 ※ 자세한 지원대상 공고문 참조 ☞ 제품 키워드, 배너 광고 등 디지털 광고 지원 - (기초 컨설팅) 업종 및 보유제품을 기반으로 타겟고객 등을 분석하여 광고목표를 설정하는 등 일대일 컨설팅 지원 - (광고 지원) 네이버, 카카오 등 포탈 광고(검색ㆍ배너ㆍ플레이스)지원 - (코칭 지원) 온ㆍ오프라인 홍보 코칭(1일) 제공을 통",
+      "foodBio": false,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
       "sources": [
         "bizinfo"
       ]
@@ -1176,7 +805,7 @@
       "attachments": [
         {
           "name": "[공고문] 2027년 농촌창업 경진대회 공고문(최종).hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779768&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5NzY4IiwiZmlsZVNuIjoiMSJ9.mPwsEOptBgAj8rDU0bm_TwiFHk-3nmHtTT4dwK-VW-M"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779768&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5NzY4IiwiZmlsZVNuIjoiMSJ9.DnVKRLzGe12RIMeLWlVV8zIbNsDlqLD24RfD5_NSMnc"
         }
       ]
     },
@@ -1209,15 +838,15 @@
       "attachments": [
         {
           "name": "[양식]+K-푸드+콜드풀링+시범사업+이용업체+지원신청서1.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779788&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5Nzg4IiwiZmlsZVNuIjoiMSJ9.XnHkXFyA-kOz9M6xMdx9HJ-DNihIocuVHAK_yCNxNSk"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779788&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5Nzg4IiwiZmlsZVNuIjoiMSJ9.ZTEzjDQ-cXQAJA2iD-_a00n5ERHeTe9ZgudaA-lFvJY"
         },
         {
           "name": "[참고]+K-푸드+콜드풀링+운항일정+및+이용단가+내역.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779788&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5Nzg4IiwiZmlsZVNuIjoiMiJ9.qDT1YGEZIttGYiDp0iuPHEM12B-a3Z9jWsxDO0YM0LI"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779788&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5Nzg4IiwiZmlsZVNuIjoiMiJ9.kN03Uo5oHrJ-nMJch0rI2k_kD9fOwAwuk_NKURkNxXM"
         },
         {
           "name": "[공고문]+2026년+K-푸드+콜드풀링+시범사업+이용업체+모집+변경공고+261112.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779787&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5Nzg3IiwiZmlsZVNuIjoiMSJ9.ssSEXqV1k7h9_u1WSjjIyXRyyv3kPcL0gRKr3G5Pvdo"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779787&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5Nzg3IiwiZmlsZVNuIjoiMSJ9.ylUEVltMiNSOPCmAGwak_2UA8Ujkmr4RrtfwxeVRjT4"
         }
       ]
     },
@@ -1246,6 +875,150 @@
       "firstSeen": "2026-11-11",
       "sources": [
         "bizinfo"
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128189",
+      "source": "bizinfo",
+      "title": "2027년 상반기 한국관 운영 국제수산박람회(보스턴ㆍ바르셀로나ㆍ방콕ㆍ도쿄) 참가업체 모집 공고",
+      "org": "해양수산부 · 수협중앙회",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-11-27",
+      "applyEnd": "2026-12-11",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128189",
+      "summary": "한국 수산식품의 판로개척 및 판매 활성화를 위해 2027년도 상반기 국제수산박람회 한국관 참가업체를 아래와 같이 모집하오니 참가를 희망하는 업체의 많은 신청 바랍니다. ☞ 국내 수산식품 생산(가공)업체 또는 수출업체 ☞ 부스임차비, 장치비, 기본비품(진열대, 상담테이블) 전액지원 - 추가비품(활어수조, 냉동ㆍ냉장고 등), 전시품 운송ㆍ통관비, 통역비 일부지원(150만원 한도)",
+      "foodBio": true,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ],
+      "attachments": [
+        {
+          "name": "붙임2. 27년 상반기 한국관 운영 국제박람회 한국관 참가 세부내역(엑셀양식)_(업체명).xlsx",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781237&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjM3IiwiZmlsZVNuIjoiMCJ9._ARwJJ533jUxkhto3YYn968wF55rAKPsoF9IYmPafqo"
+        },
+        {
+          "name": "붙임. 2027년도 상반기 한국관 운영 국제수산박람회 참가업체 모집 공고.hwpx",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781236&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjM2IiwiZmlsZVNuIjoiMSJ9.lhut2a0sYlHqqSRxWFdIg64esv2aQ8k_vCHwZPkIDj0"
+        }
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128190",
+      "source": "bizinfo",
+      "title": "2027년 상반기 무역지원센터 연계 국제박람회(일본 오사카ㆍ호주 멜버른ㆍ케냐 나이로비) 참가업체 모집 공고",
+      "org": "해양수산부 · 수협중앙회",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-11-27",
+      "applyEnd": "2026-12-11",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128190",
+      "summary": "한국 수산식품의 판로개척 및 판매 활성화를 위해 2027년 무역지원센터 연계 상반기 국제박람회 참가업체를 아래와 같이 모집하오니 참가를 희망하는 업체의 많은 신청 바랍니다. ☞ 해외시장 진출을 희망하는 국내 수산식품 생산(가공)업체 또는 수출업체 ☞ 홍보 부스 내 업체별 샘플 비치 및 바이어 상담 장소 지원",
+      "foodBio": true,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ],
+      "attachments": [
+        {
+          "name": "붙임. 2027년 무역지원센터 연계 국제박람회 참가업체 모집 공고.hwpx",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781240&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjQwIiwiZmlsZVNuIjoiMiJ9.QPsDwjoF1V8LsYNjcylinkAMqWwnRDrPT-L0pQiyntU"
+        }
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128192",
+      "source": "bizinfo",
+      "title": "2027년 상반기 국제식품박람회(종합) 통합한국관 수산식품 참가업체 모집 공고",
+      "org": "해양수산부 · 한국농수산식품유통공사",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-11-27",
+      "applyEnd": "2026-12-11",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128192",
+      "summary": "해양수산부와 한국농수산식품유통공사는 2027년 상반기 국제식품박람회에 한국관으로 참가할 국내 수산식품 수출업체를 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 수산가공식품 수출이 가능한 생산업체 또는 수출업체 ☞ 기본 부스, 운송통관비 등 지원 - 기본 부스 : 1개 부스 임차비, 등록비, 장치비, 기본 비품 등 기본 부스 운영 비용(쇼케이스, 시식대, 테이블, 의자, 전기1kw 등) - 운송통관비 등 : 운송통관비, 냉장(냉동) 비품임차비(24시간 전기료 지원 포함), 통역원 고용비 1회 참가 당 최대 150만원 ",
+      "foodBio": true,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ],
+      "attachments": [
+        {
+          "name": "국제식품박람회_참가지침(26.10.8.)3.pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781246&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjQ2IiwiZmlsZVNuIjoiMiJ9.daPG_Qu8d1SqWql2aZcG7P2q2DUXMxQJ8rBMawteDgM"
+        },
+        {
+          "name": "2027년+상반기+국제식품박람회(종합)+수산식품+참가업체+모집.pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781245&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwMywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjQ1IiwiZmlsZVNuIjoiMSJ9.vxgkT653WaCjhgnxfZQmFlBoXDk-_Tpyr862EBdt8Ag"
+        }
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128195",
+      "source": "bizinfo",
+      "title": "2027년 상반기 국제식품박람회(개별) 수산식품 참가업체 모집 공고",
+      "org": "해양수산부 · 한국농수산식품유통공사",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-11-27",
+      "applyEnd": "2026-12-11",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128195",
+      "summary": "해양수산부와 한국농수산식품유통공사는 2027년 상반기 국제식품박람회에 한국관으로 참가할 국내 수산식품 수출업체를 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 수산가공식품 수출이 가능한 생산업체 또는 수출업체 ☞ 참가비용, 운송통관비, 기타 지원(1회 참가 비용 최대 600만원) - 참가비용: 임차ㆍ장치비, 비품 임차, 온라인 등록ㆍ홍보 등 오프라인 박람회 부스 운영 비용, 등록비, 가상부스비, 필수 마케팅 비용 등 온라인 박람회 참가 비용 - 운송통관비 : 수산식품 운송통관비(정식 전시품 통관에 한함) - 기타 :",
+      "foodBio": true,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ],
+      "attachments": [
+        {
+          "name": "국제식품박람회_참가지침(26.10.8.)4.pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781250&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjUwIiwiZmlsZVNuIjoiMiJ9.TfOqt2TmtlhU5al2XT9uGH5im24BY6Z1kmgChKnMgsM"
+        },
+        {
+          "name": "2027년+국제식품박람회(개별)+수산식품+참가업체+모집.pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781249&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMjQ5IiwiZmlsZVNuIjoiMSJ9.ROxbJmzgA26tF7XiydvC2VOHB9zT29VVS429AgMGVoc"
+        }
       ]
     },
     {
@@ -1304,7 +1077,7 @@
       "attachments": [
         {
           "name": "2027 미국 바이오 전시회 (BIO USA 2027)한국관 참가기업 모집 안내.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779663&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY4OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5NjYzIiwiZmlsZVNuIjoiMCJ9.ez2uafAZxKd166IgzfLwTSb1H_S7U57067IABDKVFlk"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000779663&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc5NjYzIiwiZmlsZVNuIjoiMCJ9.FM8_lY-FC4ZglxnP1Cqy8ylcoBQWNe6lhpDT2xn6ThA"
         }
       ]
     },
@@ -1391,12 +1164,66 @@
       "attachments": [
         {
           "name": "붙임2.+(신청서)+2027년도+바이오의료기기+해외진출지원+제로트러스트+기반구축사업+정기+기업지원+모집+신청서(1차).hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780634&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNjM0IiwiZmlsZVNuIjoiMSJ9.WAAMVqYvzei-fYmats993qfNySMToYa62aQJzJCmhq8"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780634&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNjM0IiwiZmlsZVNuIjoiMSJ9.W7MFVTUCyNkAQ9JHgvgrLRQjvSUmuDCmmA5Ce_mI-Ck"
         },
         {
           "name": "붙임1.+(공고문)+2027년도+바이오의료기기+해외진출지원+제로트러스트+기반구축사업+정기+기업지원(1차)+공고_.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780633&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNjMzIiwiZmlsZVNuIjoiMSJ9.lt27MguHV-y2HuzeamBeBW07Vma6mGCiYbQiExRj5Xg"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780633&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwNjMzIiwiZmlsZVNuIjoiMSJ9.ZI-fuAt-z7sFOqeTMSmUD9BHiNLF1AR8IzKgAH35M34"
         }
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128209",
+      "source": "bizinfo",
+      "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국베어링산업협회)",
+      "org": "산업통상부 · 대한무역투자진흥공사",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-11-30",
+      "applyEnd": "2026-12-14",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128209",
+      "summary": "KOTRA와 한국베어링산업협회는 2027년 6월 16일(수) ~ 6월 18일(금) (3일간) 일본 도쿄에서 개최되는 ‘2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관 참가기업을 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관에 참가를 원하는 기업 - 전시품목 : 베어링, 모터, 스크류 등 기계요소 및 기계, 장비, 산업기술, 자동화 기술, 의료기기, 유지ㆍ보수 제품",
+      "foodBio": false,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128210",
+      "source": "bizinfo",
+      "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국금형산업진흥회)",
+      "org": "산업통상부 · 대한무역투자진흥공사",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-11-30",
+      "applyEnd": "2026-12-14",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128210",
+      "summary": "KOTRA와 (사)한국금형산업진흥회는 2027년 6월 16일(수) ~ 6월 18일(금) (3일간) 일본 도쿄에서 개최되는 ‘2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관 참가기업을 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관에 참가를 원하는 기업 - 전시품목 : 금형, 가공, 베어링, 기계부품, 공작기계, 시험&측정장비, 3D프린터, VR/AR, IoT 등 기",
+      "foodBio": false,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
       ]
     },
     {
@@ -1455,15 +1282,15 @@
       "attachments": [
         {
           "name": "(공고)_2027년_국립원예특작과학원_산업체_협력연구.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780384&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwMzg0IiwiZmlsZVNuIjoiMCJ9.9WCHGo6ogIHeqvMC_DexN_z2Z2O-VBKZPBbEMibVN_U"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780384&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwMzg0IiwiZmlsZVNuIjoiMCJ9.0TUHWIt2Yj2aAGhiS3ZDJEbm8w4UKchMRwqOqfIfbv4"
         },
         {
           "name": "(공고)_산업체_협력연구_과제제안요구서(RFP).pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780384&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwMzg0IiwiZmlsZVNuIjoiMSJ9.EgqSEOmqSDu49LhmZqsfTBnijkS74LPIQkUpExf6b5c"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780384&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwMzg0IiwiZmlsZVNuIjoiMSJ9.cas1Mkf4AtbNAwqumttVvny6ll8KXrNRuC9qwkC4YM0"
         },
         {
           "name": "(공고)_2027년_국립원예특작과학원_산업체_협력연구.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780383&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwMzgzIiwiZmlsZVNuIjoiMCJ9.e5einIobmEVaTVw9YvH7O3bFiAvhvQRxSw7_NKfarsg"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000780383&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgwMzgzIiwiZmlsZVNuIjoiMCJ9.NjiQMu5yH2AgRi205emtQ0roBOKz6MDBrkWkkiAVzAI"
         }
       ]
     },
@@ -1657,6 +1484,74 @@
       ]
     },
     {
+      "id": "bizinfo-PBLN_000000000128211",
+      "source": "bizinfo",
+      "title": "2026년 5차 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업 수혜기업 모집 공고",
+      "org": "산업통상부 · 동물세포실증지원센터",
+      "category": "기술",
+      "sector": "기술·R&D",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-12-01",
+      "applyEnd": "2026-12-31",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128211",
+      "summary": "「2026년도 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업」의 수혜기업을 아래와 같이 모집하오니, 지원을 희망하는 기업은 관련 절차에 따라 신청하여 주시기 바랍니다. ☞ 기술력은 보유하고 있으나 제조기반이 부족한 국내 제약ㆍ바이오 기업 ☞ 제조공정 최적화, 제조공정 Scale-up, 세포주 은행 제조, 전임상/임상 시험용 시료 생산, 품질시험/안정성시험 지원(기업당 정부지원금 최대 3.5억원)",
+      "foodBio": true,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ],
+      "attachments": [
+        {
+          "name": "동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원사업 수혜기업 선정 모집 공고문 (팝업)_5차.pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781360&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMzYwIiwiZmlsZVNuIjoiMCJ9.X42Hia_WHstvDX0YTwpUJozMyyrnjxBJ2__Mm630HfY"
+        },
+        {
+          "name": "동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원사업 수혜기업 선정 모집 공고문(5차).hwpx",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781360&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMzYwIiwiZmlsZVNuIjoiMSJ9.F169XqWTL_6cSbKdORo6dSIkAfcpul1EfeP-dAYpW5c"
+        },
+        {
+          "name": "동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원사업 수혜기업 선정 모집 공고문(5차) (1).pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000781359&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzgxMzU5IiwiZmlsZVNuIjoiMCJ9.Vpke0eG6twGs5ffRT5K1zWFM5pv-j0BG9IKl1EjUAlU"
+        }
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128212",
+      "source": "bizinfo",
+      "title": "2027년 Central Market HㆍEㆍB 입점 지원 사업 공고",
+      "org": "산업통상부 · 대한무역투자진흥공사",
+      "category": "경영",
+      "sector": "경영·기타",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": "2026-12-01",
+      "applyEnd": "2026-12-31",
+      "alwaysOpen": false,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128212",
+      "summary": "KOTRA 달라스무역관에서 미국 텍사스 대표 유통기업 H-E-B의 프리미엄 유통망 Central Market과 협력하여 국내 우수 소비재 기업의 미국 시장 진출을 지원합니다. 2027년 9월 Central Market 전 지점에서 개최되는 한국 테마 특별행사(Passport Event Korea)와 연계하여 현지 바이어 상담, 제품 판촉 및 정식 입점 기회를 제공하고자 하오니 화장품, 생활 소비재 분야에서 우수한 제품을 보유한 우리 기업의 많은 관심과 참여 바랍니다. ☞ 화장품, 생활 소비재 국내기업 - 지역 또는 상품 특색이 강한",
+      "foodBio": false,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ]
+    },
+    {
       "id": "bizinfo-PBLN_000000000126910",
       "source": "bizinfo",
       "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
@@ -1685,11 +1580,11 @@
       "attachments": [
         {
           "name": "(서식1~4)+지원사업+신청서+서식+일체(국제공인시험지원).hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775237&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1MjM3IiwiZmlsZVNuIjoiMCJ9.SkdmTFCZZFe-sXakqjnlW5kL7lk6wEhHPeAhJSlIgUM"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775237&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1MjM3IiwiZmlsZVNuIjoiMCJ9.wuVCsLhPTSJVjkXghB2C7mLK4a6Ia21m0pF7SxumtF4"
         },
         {
           "name": "「AI기반 슬립테크 국제협력 실증 확산 지원사업」 공고문_260929_국제공인시험지원+.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775236&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1MjM2IiwiZmlsZVNuIjoiMCJ9.EI5gOomOUbRDjc5OIU7Bn2VprCRD5mWEKGhHQ1hgxGU"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775236&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwNywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1MjM2IiwiZmlsZVNuIjoiMCJ9.cotR5KWZFJdGn3-1TIaWMD9UEc1EHLdlvp67P_h8s68"
         }
       ]
     },
@@ -1851,6 +1746,70 @@
       "enyyRaw": "",
       "privateHost": false,
       "firstSeen": "2026-09-23",
+      "sources": [
+        "bizinfo"
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000121003",
+      "source": "bizinfo",
+      "title": "2026년 수출패키징 지원사업 지원업체 모집 공고",
+      "org": "해양수산부 · 한국수산회",
+      "category": "수출",
+      "sector": "판로·수출",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": null,
+      "applyEnd": null,
+      "alwaysOpen": true,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121003",
+      "summary": "(사)한국수산회에서는 해양수산부의 해외시장개척사업의 일환으로 수산물 수출업체의 상품 포장재 제작에 필요한 비용 지원을 통해 수산식품의 부가가치 및 수출 경쟁력 제고를 위한「2026년 수출패키징 지원 사업」을 추진하오니, 관심 있는 업체의 많은 참여 바랍니다. ☞ 수산식품 수출을 희망하거나 수출 중인 생산ㆍ가공ㆍ유통 업체 ☞ 선도유지 패키징, 포장재 고도화 지원 - (선도유지 포장재 및 부자재) 품목별 선도유지에 특화된 포장재비 및 부자재비 지원 - (냉동ㆍ냉장 포장재 및 부자재) 냉동ㆍ냉장에 특화된 포장재비 및 부자재비, 기기렌탈비",
+      "foodBio": true,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
+      "sources": [
+        "bizinfo"
+      ],
+      "attachments": [
+        {
+          "name": "공고-2026-21호-붙임-2026년-수출패키징-지원사업-모집-공고_F.hwp",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000752053&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzUyMDUzIiwiZmlsZVNuIjoiMiJ9.biLmEE97dunK3Fjr0YwHyMS6C3BZ9DESwFL9sf4l8J0"
+        },
+        {
+          "name": "공고-2026-21호-붙임-2026년-수출패키징-지원사업-모집-공고_F+.pdf",
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000751919&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzUxOTE5IiwiZmlsZVNuIjoiMiJ9.SbVWOVeNJxidBBWm7VB_xSHogbbADeu4KmBSaFZmfsE"
+        }
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000121025",
+      "source": "bizinfo",
+      "title": "2026년 해양플랜트 서비스산업 엔지니어링 기술 지원 공고(해양플랜트 서비스산업 장비 공동활용 및 인력양성 사업)",
+      "org": "해양수산부 · 선박해양플랜트연구소",
+      "category": "기술",
+      "sector": "기술·R&D",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": null,
+      "applyEnd": null,
+      "alwaysOpen": true,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121025",
+      "summary": "한국해양과학기술원 부설 선박해양플랜트연구소 해양플랜트산업지원센터(거제시, 장목소재)에서는 해양플랜트 서비스산업을 지원하기 위하여 ‘해양플랜트 서비스산업 엔지니어링 기술 지원’ 세부사업을 진행합니다. 관심 있으신 기업의 많은 참여를 바랍니다. ☞ 국내 해양플랜트서비스산업 관련 모든 기업(해양재생에너지 등 포함) - 지원받는 엔지니어링 결과를 활용하여 기업에서 추진하는 해양플랜트서비스산업과 연계하고, 기술향상을 통한 관련 사업 입찰 지원 또는 매출 등이 가능한 기업 ☞ 해양플랜트 서비스산업 해석 및 엔지니어링 기술 지원",
+      "foodBio": false,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
       "sources": [
         "bizinfo"
       ]
@@ -2235,15 +2194,15 @@
       "attachments": [
         {
           "name": "[양식] 신청서_생물학적 시험평가인증 지원사업.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756542&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2NTQyIiwiZmlsZVNuIjoiMCJ9.65hIZXmFsJBFkFMvqOL06Mkw-e1-av4yUMgHE4GBL2c"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756542&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2NTQyIiwiZmlsZVNuIjoiMCJ9.KfI5kFsMgK-W_Dmlj7LifZAznl2EPGdEDWV-Tx252lQ"
         },
         {
           "name": "[양식] 신청서_생물학적 시험평가인증 지원사업.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756542&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2NTQyIiwiZmlsZVNuIjoiMSJ9.KhwnB_zLfdwvWshGHXKCBEYOiLK8REwU9twp8mbx9aA"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756542&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2NTQyIiwiZmlsZVNuIjoiMSJ9.N5-mvJS3EzG5RoimO7vyL7N4gkVWp3kpK4CyQ9y1cGw"
         },
         {
           "name": "[공고문] 2026년 생물학적 시험평가인증 지원사업 (2차).pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756541&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2NTQxIiwiZmlsZVNuIjoiMCJ9.yb3oVrChvaYpTj97uaAJcxoxAOt2x-sLlLiizj_6-Gw"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000756541&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU2NTQxIiwiZmlsZVNuIjoiMCJ9.ros-UI5F6s9aULAHQSOpK3Z5F6LSNA4pC6fQy8RM7GY"
         }
       ]
     },
@@ -2357,19 +2316,19 @@
       "attachments": [
         {
           "name": "(경쟁력분석형)+맞춤형+조사+지원사업+신청서2.xlsx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758453&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUzIiwiZmlsZVNuIjoiMSJ9.mdM3YT7fvSz5u3d9rVU0vgaFBJ_tz2ojrSg5CsuiW-w"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758453&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUzIiwiZmlsZVNuIjoiMSJ9.bUJ066z2wZ7DPexaA7h3iSke9qEinPc7_5QRrByy96o"
         },
         {
           "name": "(시장분석형)+맞춤형+조사+지원사업+신청서1.xlsx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758453&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUzIiwiZmlsZVNuIjoiMiJ9.Q1PWWbeSpH2KYNirmyUA7Mm4XFKb84tBgl9JaitZW78"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758453&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUzIiwiZmlsZVNuIjoiMiJ9.nUyPX_jwnGJ6D_orXcALQm6I6R6d8WKczUJuJemD1eQ"
         },
         {
           "name": "(참고)+24~25년+수출기업+맞춤형+보고서+발간+리스트1.xlsx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758453&fileSn=3&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUzIiwiZmlsZVNuIjoiMyJ9.uaOjlXSpdBqmAWmgOOoSUwVRATG2b88S0FiNu3Cj3vo"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758453&fileSn=3&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUzIiwiZmlsZVNuIjoiMyJ9.uCqvfGleANlKc3tFpL27guekfuUOGOCt3QBlR3y9q3k"
         },
         {
           "name": "2026년+수출기업+맞춤형+조사+지원사업+추가모집+공고문.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758452&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5MywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUyIiwiZmlsZVNuIjoiMCJ9.NGc3YSKk4lNPrVTvUXlwq893DKKlO0BsItzbEy7FnYk"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000758452&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIwOSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU4NDUyIiwiZmlsZVNuIjoiMCJ9.7-oBVa2m7peyqXEmUTDfn_cvlvpV0Me7hQeVwzdvUqo"
         }
       ]
     },
@@ -2456,11 +2415,11 @@
       "attachments": [
         {
           "name": "2.+해외+네트워크+활용+K-푸드+정품+전시+홍보+제품+신청서.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000759724&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU5NzI0IiwiZmlsZVNuIjoiMSJ9.vjaor2cegWDKoYvJiCmcKFZ2wREOmt-1lvsF5tQdukU"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000759724&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU5NzI0IiwiZmlsZVNuIjoiMSJ9.HQ0zW-S1HHVAHTsKVDJdViJBHNGtJ2qoXI_JPvopvNc"
         },
         {
           "name": "1.+해외+네트워크+활용+K-푸드+정품+전시+홍보+제품+모집+공고+.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000759721&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU5NzIxIiwiZmlsZVNuIjoiMCJ9.ZHjRozTYqRKh2JFDk86Z1uNaJFRC1LwvD9ZCzJ6Ghb0"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000759721&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzU5NzIxIiwiZmlsZVNuIjoiMCJ9.BzUFfoaA2j5G8QBO01Q1ntxyJP1wh9W63UZGTIcIqwQ"
         }
       ]
     },
@@ -2655,19 +2614,19 @@
       "attachments": [
         {
           "name": "2.+2026년+복합형+거점+물류센터(DC)+지원사업+참가업체+신청서(양식)1.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765041&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQxIiwiZmlsZVNuIjoiMSJ9.gm1iTXh_JnfB-2O7ZwVS3GWEwBq4Yy8FZSpYhhu_Bs4"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765041&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQxIiwiZmlsZVNuIjoiMSJ9.KZlS3GzesU6cvmIWf3yLTWmCU3lF9IcAc8s52uTPgjc"
         },
         {
           "name": "3.+2026년+복합형+거점+물류센터(DC)+현황_게시용1.xlsx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765041&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQxIiwiZmlsZVNuIjoiMiJ9.xOImq-Zv0VG1m9lOjRqRp8MybGVX325ln2xlZ_Ix-LM"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765041&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQxIiwiZmlsZVNuIjoiMiJ9.o_9jJd5MBwYt6vHOE7OwkhNg5rKP2xF5MBWEwnGb3V0"
         },
         {
           "name": "4.+(참고)+무역통계+정보제공+동의_온라인+동의+프로세스2.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765041&fileSn=3&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQxIiwiZmlsZVNuIjoiMyJ9.JCuq3PbKPQWOta85vRvUpimCcLx40bYNw-yqDazmE6A"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765041&fileSn=3&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQxIiwiZmlsZVNuIjoiMyJ9.yg5Lt6HMs-TNJLVPdJOyRgxxjngrRz4UUV5HHjOFkvg"
         },
         {
           "name": "1.+2026년+복합형+거점+불류센터(D.C)+지원사업+수출업체+수시모집+공고1.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765040&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQwIiwiZmlsZVNuIjoiMSJ9.KsmwhzYjiuwDxZ-hCUH7prNBVHmd432EGFdnMoeS9wA"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000765040&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY1MDQwIiwiZmlsZVNuIjoiMSJ9.dlhqRzxS1lsT2-vZAPM6T8Nq391m4Opa4_jOcHXl4lc"
         }
       ]
     },
@@ -2700,11 +2659,11 @@
       "attachments": [
         {
           "name": "[신청양식]+2026년+글로벌+K-푸드페어·국제식품박람회+비대면+홍보+참여기업+신청서.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000766135&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY2MTM1IiwiZmlsZVNuIjoiMCJ9.z61pMhOXgn-FUxqj0PKuYlGVMMNptQkVzD896yT978Y"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000766135&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY2MTM1IiwiZmlsZVNuIjoiMCJ9.BK4JLuchGsYllhk-6wIqdHVCerty44p3gmkIkqU37Eo"
         },
         {
           "name": "[공고문]+2026년+글로벌+K-푸드페어+국제식품박람회+비대면+홍보+참여기업+모집공고.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000766134&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY2MTM0IiwiZmlsZVNuIjoiMCJ9.aGb7Ust3-SgksYYMDV53z5hiygagc2LtygyuOZdQCZ8"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000766134&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzY2MTM0IiwiZmlsZVNuIjoiMCJ9._1OerbNENfvECaFKcofivO5dyQksfPb5RL8wA4ItQws"
         }
       ]
     },
@@ -3061,11 +3020,11 @@
       "attachments": [
         {
           "name": "[양식] 2026년 생물학적시험평가인증지원사업_신청서.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000773544&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzczNTQ0IiwiZmlsZVNuIjoiMSJ9.CsPVMrp0Mg8I-N_MuC6rWwH6rVMh_TXjD8ZXFohHNGI"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000773544&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzczNTQ0IiwiZmlsZVNuIjoiMSJ9.goc2I8bE9C4RSEbNubUODe09qYmBYZVvsgbbsDNAXt8"
         },
         {
           "name": "[공고문] 2026년 생물학적시험평가인증지원사업_3차+.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000773543&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzczNTQzIiwiZmlsZVNuIjoiMSJ9.pqoJ1rB2eXPccN0bexS4uVRm6aL7_2RBOMzwdlr8ikk"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000773543&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzczNTQzIiwiZmlsZVNuIjoiMSJ9.oidWk3YtHUWjsZkWmV68uhmz_HH7iYGe7PS9MAbpO5E"
         }
       ]
     },
@@ -3152,15 +3111,15 @@
       "attachments": [
         {
           "name": "붙임_2._의료기기·바이오_부품·모듈_인증시험_기술지원_지원신청서.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775484&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NDg0IiwiZmlsZVNuIjoiMCJ9.k-kRiliOpn_WUxMYe-66sux7jYJtQJtSTt4J31rppp4"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775484&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NDg0IiwiZmlsZVNuIjoiMCJ9.L3dgMRQ6_JVd_G6timxExyPVmjeHjv3FUSZBAn0MzEY"
         },
         {
           "name": "붙임_3._의료기기·바이오_부품·모듈_인증시험_기술지원_기타서식_20260930.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775484&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NDg0IiwiZmlsZVNuIjoiMSJ9.7byqRUP8UAu7ltphfl3VS_HFnxpgeqT3NDgThk4ZOC0"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775484&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NDg0IiwiZmlsZVNuIjoiMSJ9.uo6eSl2FimvKMDmwsycejesXM6g9btww8FvhKgCTlzY"
         },
         {
           "name": "붙임_1._의료기기·바이오_부품·모듈_인증시험_기술지원_기업모집공고문(수정공고)_20260930.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775483&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5NywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NDgzIiwiZmlsZVNuIjoiMCJ9.Rdc0HTW69wjputQgtKSg6N9K3n7iMrCovWbvZ2MHK-w"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000775483&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMiwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc1NDgzIiwiZmlsZVNuIjoiMCJ9.AdculdZcY8MrGcp9WIXiZQCCN0rzciOA6P9ZFVCF7zI"
         }
       ]
     },
@@ -3301,15 +3260,15 @@
       "attachments": [
         {
           "name": "[붙임1] 서천군 예비창업자 지원사업 신청서.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777743&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3NzQzIiwiZmlsZVNuIjoiMCJ9.sfIisqDfF00AIKJ_ppGHBqxlvSGviqYuiz3QtTloQlM"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777743&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3NzQzIiwiZmlsZVNuIjoiMCJ9.ePK5lXp1ZIVOVWG4VhNAdULcrnMDJZaNUgUTjLVNxj0"
         },
         {
           "name": "[붙임2] 개인정보 이용 동의서 및 중복지원금지 확약서.hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777743&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3NzQzIiwiZmlsZVNuIjoiMSJ9.BX8sDa2b4RfAV2gnZuf70KZ0piKfUX6BZH9_UDrnXJs"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777743&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3NzQzIiwiZmlsZVNuIjoiMSJ9.jd0_YBJK49PQXb5hxYkPRE8H-uLzqtF9PpD6-CMF_XM"
         },
         {
           "name": "서천군 예비창업자 지원사업 프로그램 공고문(상시).hwp",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777742&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3NzQyIiwiZmlsZVNuIjoiMCJ9._cktbZURprz3LtXM5w5ZanH03Az_kaEqWEzOb7ktw90"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777742&fileSn=0&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxMywiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3NzQyIiwiZmlsZVNuIjoiMCJ9.B80RhfnrgeURNvOOVL3RzLsvfzs7HiuCFqvrc5KV6Ss"
         }
       ]
     },
@@ -3342,11 +3301,11 @@
       "attachments": [
         {
           "name": "붙임2. 글로벌 진출 스마트 휴머니제이션 기업지원사업 신청서.hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777943&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQzIiwiZmlsZVNuIjoiMSJ9.658jakupPAXQR4YskdeswLe02K9JhVCngmBUSlnSS-I"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777943&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQzIiwiZmlsZVNuIjoiMSJ9.xCx0vGwh3xp-5ffl2HL_qJW1xjAlSw6FXfxdfH_LvjI"
         },
         {
           "name": "붙임1. [공고문] 글로벌 진출 스마트 휴머니제이션 사업(상시공고)-.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777942&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQyIiwiZmlsZVNuIjoiMiJ9.eQlJPsmB0ng_V4EcZvB3npGxhtjSaVlt3S5caNFoyjc"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777942&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQyIiwiZmlsZVNuIjoiMiJ9.Y2vhA5YGEoNxGMFI-uzP_FSWsmymwoEGUxBhLU1_bqU"
         }
       ]
     },
@@ -3379,15 +3338,15 @@
       "attachments": [
         {
           "name": "바이오생체활성제품 글로벌 사업화지원 기업지원사업 신청서류(시험평가 인허가 품질인증 마케팅 전시회 컨설팅 디자인).hwpx",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777947&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQ3IiwiZmlsZVNuIjoiMSJ9.QuW0p7lox1mWEiO08-zbte2VJoDMDGC3nXp7s4_RQTE"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777947&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQ3IiwiZmlsZVNuIjoiMSJ9.qluv_1o000traGsRwrOkJbBKYUDGFwoNx9sh_1wjAXk"
         },
         {
           "name": "바이오글로벌 사업화지원센터 소개자료.pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777947&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQ3IiwiZmlsZVNuIjoiMiJ9.v2c3QlNCl544qizcr4CL2ICPeP4gzY_qDDkcbjW9yv8"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777947&fileSn=2&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQ3IiwiZmlsZVNuIjoiMiJ9.iKOOv5Yci8JjUKWPU6RHPL7M44ZvTY0zErSZ7tqWhM4"
         },
         {
           "name": "2026 바이오글로벌 사업화지원센터 기업지원사업 공고문(상시).pdf",
-          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777946&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjAwNzY5OSwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQ2IiwiZmlsZVNuIjoiMSJ9.iXl67kwU0dJWZ0jiysK7KaKrmND1X8arKz6iO23po2k"
+          "url": "https://www.bizinfo.go.kr/cmm/fms/fileDown.do?atchFileId=FILE_000000000777946&fileSn=1&downloadToken=eyJhbGciOiJIUzI1NiJ9.eyJwdXJwb3NlIjoiZmlsZV9kb3dubG9hZCIsImlhdCI6MTc5NjEyMDIxNCwiYXRjaEZpbGVJZCI6IkZJTEVfMDAwMDAwMDAwNzc3OTQ2IiwiZmlsZVNuIjoiMSJ9.tFq4jU6Ts4HqgJ8OG6miLeREusDg4Svcrs48GmjLPTg"
         }
       ]
     },
@@ -3522,6 +3481,33 @@
       "enyyRaw": "",
       "privateHost": false,
       "firstSeen": "2026-11-26",
+      "sources": [
+        "bizinfo"
+      ]
+    },
+    {
+      "id": "bizinfo-PBLN_000000000128194",
+      "source": "bizinfo",
+      "title": "2027년 조달청 우수제품 지정계획 공고",
+      "org": "조달청 · 직접수행",
+      "category": "기술",
+      "sector": "기술·R&D",
+      "orgType": "중앙부처·공공",
+      "region": "전국",
+      "target": "중소기업",
+      "applyStart": null,
+      "applyEnd": null,
+      "alwaysOpen": true,
+      "status": "open",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128194",
+      "summary": "2027년도 조달청 우수제품 지정 계획을 아래와 같이 공고합니다. ☞ 「조달사업에 관한 법률 제26조」(우수조달물품등의 지정) 제1항 제1호에서 정한 기업이 생산하는 물품 및 소프트웨어로서「우수조달물품 지정관리 규정」 제4조에 해당하는 제품 ☞ 조달청 우수제품 지정 지원 ※ 자세한 지원내용 공고문 참조",
+      "foodBio": false,
+      "youngOk": null,
+      "enyyOk": null,
+      "ageRaw": "",
+      "enyyRaw": "",
+      "privateHost": false,
+      "firstSeen": "2026-12-01",
       "sources": [
         "bizinfo"
       ]
